@@ -1,3 +1,4 @@
+HEAD
 # UAS Software Quality Assurance
 
 ## Nama
@@ -27,5 +28,8 @@ uv run python main.py
 ## Pengujian
 Pengujian awal:
 10 + 5 = 15.0
-
+uv run python -m unittest discover -s tests -v
 Status: PASS
+# uas-sqa-2304030055
+UAS Software Quality Assurance
+origin/main
