@@ -9,5 +9,5 @@ def kali(a, b):
 
 def bagi(a, b):
     if b == 0:
-        raise ValueError("Tidak bisa membagi dengan nol")
+        raise ValueError("Pembagian gagal: angka pembagi tidak boleh nol.")
     return a / b
