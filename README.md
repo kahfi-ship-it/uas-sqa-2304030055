@@ -1,5 +1,4 @@
-HEAD
-# UAS Software Quality Assurance
+﻿# UAS Software Quality Assurance
 
 ## Nama
 Muhamad Kahfi
@@ -8,7 +7,7 @@ Muhamad Kahfi
 2304030055
 
 ## Kelas
-6C
+7C
 
 ## Deskripsi Program
 Program kalkulator sederhana berbasis Python.
@@ -26,10 +25,8 @@ Jalankan perintah berikut pada terminal:
 uv run python main.py
 
 ## Pengujian
-Pengujian awal:
-10 + 5 = 15.0
+Pengujian otomatis dijalankan menggunakan perintah:
+
 uv run python -m unittest discover -s tests -v
-Status: PASS
-# uas-sqa-2304030055
-UAS Software Quality Assurance
-origin/main
+
+Hasil pengujian: 5 test berhasil (OK).
