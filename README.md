@@ -1,5 +1,3 @@
-HEAD
-
 # UAS Software Quality Assurance
 
 ## Nama
@@ -42,5 +40,11 @@ Status: PASS
 # uas-sqa-2304030055
 
 UAS Software Quality Assurance
+origin/main
+
+\# uas-sqa-2304030055
+
+UAS Software Quality Assurance
+
 origin/main
 
