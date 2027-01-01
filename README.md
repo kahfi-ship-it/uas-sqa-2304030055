@@ -1,48 +1,64 @@
 # \# UAS Software Quality Assurance
 
-# UAS Software Quality Assurance
+# 
 
-## Nama
+# \## Nama
 
-Muhamad Kahfi
+# Muhamad Kahfi
 
-## NIM
+# 
 
-2304030055
+# \## NIM
 
-## Kelas
+# 2304030055
 
-6C
+# 
 
-## Deskripsi Program
+# \## Kelas
 
-Program kalkulator sederhana berbasis Python.
+# 7C
 
-## Fitur
+# 
 
-1. Penjumlahan
-2. Pengurangan
-3. Perkalian
-4. Pembagian
-5. Validasi pembagian dengan nol
+# \## Deskripsi Program
 
-## Cara Menjalankan
+# Program kalkulator sederhana berbasis Python.
 
-Jalankan perintah berikut pada terminal:
+# 
 
-uv run python main.py
+# \## Fitur
 
-## Pengujian
+# 1\. Penjumlahan
 
-Pengujian awal:
-10 + 5 = 15.0
-uv run python -m unittest discover -s tests -v
-Status: PASS
+# 2\. Pengurangan
 
-# uas-sqa-2304030055
+# 3\. Perkalian
 
-UAS Software Quality Assurance
-origin/main
+# 4\. Pembagian
 
-Status: PASS
+# 5\. Validasi pembagian dengan nol
+
+# 
+
+# \## Cara Menjalankan
+
+# Jalankan perintah berikut pada terminal:
+
+# 
+
+# uv run python main.py
+
+# 
+
+# \## Pengujian
+
+# Pengujian otomatis dijalankan menggunakan perintah:
+
+# 
+
+# uv run python -m unittest discover -s tests -v
+
+# 
+
+# Hasil pengujian: 5 test berhasil (OK).
 
